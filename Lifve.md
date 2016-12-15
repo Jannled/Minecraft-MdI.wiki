@@ -1,5 +1,5 @@
 #Lifve
-***
+
 Lifve is a Varo like gamemode.
 ***
 ##Config example
